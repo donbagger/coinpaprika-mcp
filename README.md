@@ -30,15 +30,6 @@ CoinPaprika MCP connects Claude to live crypto market data for 8,000+ coins. No 
 
 ## Installation
 
-### Installing via Smithery
-
-To install CoinPaprika MCP for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@coinpaprika/coinpaprika-mcp):
-
-```bash
-npx -y @smithery/cli install @coinpaprika/coinpaprika-mcp --client claude
-```
-
-### Manual Installation
 ```bash
 # Install globally (recommended for regular use)
 npm install -g @coinpaprika/mcp
